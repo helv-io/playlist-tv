@@ -50,8 +50,8 @@ android {
         applicationId = "tv.playlist.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 16
-        versionName = "1.2.2"
+        versionCode = 17
+        versionName = "1.3.0"
         buildConfigField("String", "PLAYLIST_URL", "\"https://example.com/channels.m3u\"")
     }
 
@@ -63,6 +63,21 @@ android {
                 keyAlias = releaseKeyAlias
                 keyPassword = releaseKeyPassword
             }
+        }
+    }
+
+    // Two distributions of the same app id and signing key:
+    //  - github: sideload APKs published on GitHub Releases, with the in-app update check.
+    //  - play: Google Play build, without REQUEST_INSTALL_PACKAGES and without the updater.
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("github") {
+            dimension = "distribution"
+            buildConfigField("boolean", "ENABLE_GITHUB_UPDATER", "true")
+        }
+        create("play") {
+            dimension = "distribution"
+            buildConfigField("boolean", "ENABLE_GITHUB_UPDATER", "false")
         }
     }
 
@@ -131,4 +146,6 @@ dependencies {
     implementation("androidx.tvprovider:tvprovider:1.1.0")
     implementation("androidx.work:work-runtime:2.10.5")
     testImplementation("junit:junit:4.13.2")
+    // Real org.json for JVM unit tests (the android.jar stub throws "not mocked").
+    testImplementation("org.json:json:20250517")
 }

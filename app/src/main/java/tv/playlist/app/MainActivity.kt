@@ -27,6 +27,7 @@ import tv.playlist.app.store.PlaylistIntents
 import tv.playlist.app.store.PlaylistStore
 import tv.playlist.app.store.UpsertRejected
 import tv.playlist.app.sync.ChannelSync
+import tv.playlist.app.update.UpdatesUi
 import java.util.UUID
 import java.util.concurrent.Executors
 
@@ -48,6 +49,7 @@ class MainActivity : Activity() {
     }
     private var resumed = false
     private var skipNextSync = false
+    private lateinit var updates: UpdatesUi
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -70,6 +72,14 @@ class MainActivity : Activity() {
         findViewById<Button>(R.id.channels_button).setOnClickListener {
             if (store.list().isNotEmpty()) showHome()
         }
+        updates = UpdatesUi(
+            this,
+            findViewById(R.id.update_banner),
+            findViewById(R.id.check_updates),
+            findViewById(R.id.update_status),
+            io,
+        )
+        updates.bind()
         toastView.setOnClickListener { hideToast() }
         stopToast = SetupBridge.addToast { showToast(it) }
         stopCommand = SetupBridge.addCommand { action, key ->
@@ -102,6 +112,8 @@ class MainActivity : Activity() {
         super.onStart()
         resumed = true
         render()
+        updates.checkOnLaunch()
+        updates.resumePendingInstall()
         if (skipNextSync) {
             skipNextSync = false
             return

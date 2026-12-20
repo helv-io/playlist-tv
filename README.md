@@ -13,7 +13,8 @@ Turn any M3U playlist into Android TV Live TV channels, a Home screen preview ro
 - **Phone setup via QR code:** The TV starts a LAN-only local HTTP server on a random high port with a per-session random token. Scan the QR code on your phone to add playlists, set auth/headers, reorder channels, and build grids without fighting the TV remote.
 - **Multi-feed Grids:** Combine multiple feeds into a single channel (`2×2`, `1+2`, `3×3`, and more) with focus navigation and instant full-screen zoom.
 - **Android TV integration:** Publishes channels to `TvInputService` / `TvContract` (Live TV) and to the Android TV / Google TV / Projectivy Home screen preview row with opportunistic last-frame thumbnails.
-- **Privacy first:** Zero telemetry, zero analytics, zero cloud accounts. See [PRIVACY.md](PRIVACY.md).
+- **Privacy first:** No telemetry, no analytics, no cloud accounts. See [PRIVACY.md](PRIVACY.md).
+- **Updates from GitHub:** The APKs on [GitHub Releases](https://github.com/helv-io/playlist-tv/releases) check GitHub for newer releases (at most once every 12 hours, or with **Check for updates** in Setup) and offer to download and install them. The Google Play build leaves this out and updates through Google Play.
 
 ## Building & Signing (Android TV)
 
@@ -23,10 +24,14 @@ Run unit tests:
 ./gradlew test
 ```
 
-Build an unsigned release APK and App Bundle:
+There are two build flavors that share the same `applicationId` (`tv.playlist.app`) and signing key:
+
+- `github`: sideload APK published on GitHub Releases, with the in-app update check and `REQUEST_INSTALL_PACKAGES`.
+- `play`: Google Play build (App Bundle), without the updater and without `REQUEST_INSTALL_PACKAGES`.
 
 ```bash
-./gradlew assembleRelease bundleRelease
+./gradlew testGithubDebugUnitTest testPlayDebugUnitTest
+./gradlew assembleGithubRelease bundlePlayRelease
 ```
 
 To produce signed release builds, supply signing credentials via a gitignored `keystore.properties` file in the repo root (or set `KEYSTORE_PROPERTIES=/path/to/keystore.properties`):
