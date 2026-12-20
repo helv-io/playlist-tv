@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1
+
+- No changes. Test release for the in-app update check.
+
 ## 1.3.0
 
 - Added `github` and `play` build flavors with the same app id and signing key.
