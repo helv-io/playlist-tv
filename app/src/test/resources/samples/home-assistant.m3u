@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="front-door" tvg-name="Front door" tvg-chno="1" tvg-logo="https://ha.example.com/local/front.png" group-title="Cameras",Front door
+https://ha.example.com/api/hls/TOKEN/master_playlist.m3u8
+#EXTINF:-1 tvg-id="driveway" tvg-name="Driveway" tvg-chno="2" group-title="Cameras",Driveway
+https://ha.example.com/api/camera_proxy_stream/camera.driveway?token=TOKEN

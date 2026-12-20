@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Playlist TV</string>
+    <string name="setup">Setup</string>
+    <string name="scan_setup">Scan to set up on your phone</string>
+    <string name="phone_connected">Phone connected</string>
+    <string name="saved_from_phone">Saved from phone</string>
+    <string name="tagline">M3U playlists as Live TV channels. Select a channel to play it in this app. Stream addresses are read again on each tune unless a playlist caches them.</string>
+    <string name="play_hint">Channel up and down switch streams while one is playing.</string>
+    <string name="tuning">Tuning…</string>
+    <string name="reconnecting">Reconnecting…</string>
+    <string name="grid_missing">Missing</string>
+    <string name="add_playlist">Add playlist</string>
+    <string name="sync_channels">Sync channels</string>
+    <string name="playlists">Playlists</string>
+    <string name="channels">Channels</string>
+    <string name="no_playlists">No playlists yet.</string>
+    <string name="no_channels">No channels yet.</string>
+    <string name="syncing">Syncing…</string>
+    <string name="edit_title">Edit playlist</string>
+    <string name="add_title">Add playlist</string>
+    <string name="url_label">Playlist URL</string>
+    <string name="url_hint">https://example.com/channels.m3u</string>
+    <string name="name_label">Name</string>
+    <string name="name_hint">Home</string>
+    <string name="cache_label">Cache stream URLs. Off reads the playlist again on every tune. On reuses URLs until playback fails.</string>
+    <string name="show_on_home">Show on Home screen</string>
+    <string name="use_last_frame">Use last frame as tile art</string>
+    <string name="user_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="headers_label">Headers</string>
+    <string name="headers_hint">Authorization: Bearer …</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="confirm_delete">Confirm delete</string>
+    <string name="bad_url">Playlist URL must start with http:// or https://.</string>
+    <string name="bad_headers">Headers must be one Name: value per line.</string>
+    <string name="bad_credentials">Username and password cannot contain line breaks.</string>
+    <string name="too_long">That value is too long.</string>
+    <string name="sync_failed">Could not sync channels.</string>
+    <string name="set_url">Set a playlist URL.</string>
+    <string name="auth_set">auth set</string>
+    <string name="cache_on">Cache on</string>
+    <string name="cache_off">Cache off</string>
+</resources>

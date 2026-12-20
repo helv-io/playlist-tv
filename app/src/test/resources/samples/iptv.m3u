@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="yard" tvg-chno="10" group-title="Cameras",Yard
+rtsp://rtsp.example.com:8554/yard
+#EXTINF:-1 tvg-id="news" tvg-chno="20" group-title="News",News
+https://iptv.example.com/live/news.m3u8
+#EXTINF:-1 tvg-id="dash" group-title="News",Dash
+https://iptv.example.com/live/news.mpd
+#EXTINF:-1 tvg-id="clip" group-title="Files",Clip
+https://media.example.com/clip.mp4

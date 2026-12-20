@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Playlist TV</title>
+  <link rel="stylesheet" href="phone.css">
+</head>
+<body>
+  <header>
+    <h1>Playlist TV</h1>
+    <p id="now">Nothing playing</p>
+  </header>
+  <main id="view"></main>
+  <nav>
+    <button type="button" id="nav-setup" data-view="setup">Setup</button>
+    <button type="button" id="nav-channels" data-view="channels">Channels</button>
+    <button type="button" id="nav-remote" data-view="remote">Remote</button>
+  </nav>
+  <button type="button" id="toast" class="toast" hidden></button>
+  <script src="phone.js"></script>
+</body>
+</html>

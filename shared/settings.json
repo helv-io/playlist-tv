@@ -1,0 +1,68 @@
+{
+  "playlist": [
+    {
+      "key": "url",
+      "type": "url",
+      "label": "Playlist URL",
+      "hint": "https://example.com/channels.m3u",
+      "required": true,
+      "onTv": true,
+      "maxLength": 4096
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": "Name",
+      "hint": "Cameras",
+      "onTv": true,
+      "maxLength": 80
+    },
+    {
+      "key": "cache",
+      "type": "bool",
+      "label": "Cache stream URLs",
+      "help": "Off reads the playlist again on every tune.",
+      "default": false,
+      "onTv": true
+    },
+    {
+      "key": "user",
+      "type": "text",
+      "label": "Username",
+      "onTv": false,
+      "maxLength": 200
+    },
+    {
+      "key": "password",
+      "type": "password",
+      "label": "Password",
+      "onTv": false,
+      "maxLength": 200
+    },
+    {
+      "key": "headers",
+      "type": "text",
+      "label": "Headers",
+      "hint": "Name: value",
+      "multiline": true,
+      "onTv": false,
+      "maxLength": 4000
+    },
+    {
+      "key": "showOnHome",
+      "type": "bool",
+      "label": "Show on home screen",
+      "default": true,
+      "onTv": false,
+      "platforms": ["android"]
+    },
+    {
+      "key": "useLastFrame",
+      "type": "bool",
+      "label": "Use last frame as tile art",
+      "default": true,
+      "onTv": false,
+      "platforms": ["android"]
+    }
+  ]
+}

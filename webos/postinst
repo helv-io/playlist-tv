@@ -1,0 +1,6 @@
+#!/bin/sh
+SVC_DIR="/media/developer/apps/usr/palm/services/io.helv.playlisttv.service"
+if [ -x "$SVC_DIR/elevate-service" ]; then
+  "$SVC_DIR/elevate-service" || true
+fi
+exit 0

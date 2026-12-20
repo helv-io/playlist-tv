@@ -1,0 +1,10 @@
+{
+  "id": "io.helv.playlisttv.service",
+  "description": "Playlist TV phone setup",
+  "services": [
+    {
+      "name": "io.helv.playlisttv.service",
+      "description": "Local setup server"
+    }
+  ]
+}
