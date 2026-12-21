@@ -9,10 +9,7 @@ captures/
 .DS_Store
 *.apk
 *.aab
-*.ipk
 *.keystore
 *.jks
 signing/
-webos/dist/
-webos/clip.mp4
 output-metadata.json

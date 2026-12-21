@@ -2,7 +2,7 @@
 
 **Last updated:** December 19, 2026
 
-Playlist TV is an open-source M3U playlist and live stream player for Android TV and LG webOS.
+Playlist TV is an open-source M3U playlist and live stream player for Android TV.
 
 ## Data Collection
 

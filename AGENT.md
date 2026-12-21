@@ -12,4 +12,3 @@ Every new setting must be added to that file and exposed in the mobile UI. The p
 
 The TV runs a local HTTP server on a random high port. The setup URL carries a random per-session token. Every request must present that token, and the peer must be on the LAN.
 
-On webOS the server is the JS service `io.helv.playlisttv.service`, not the web app. It starts when the app subscribes and exits when the app closes. See the README for that lifecycle.

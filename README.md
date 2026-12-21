@@ -1,9 +1,8 @@
 # Playlist TV
 
-Turn any M3U playlist into Android TV Live TV channels, a Home screen preview row, multi-camera grid views, and a fast in-app player — configured from your phone with a QR code. Also includes an LG webOS app in `webos/`.
+Turn any M3U playlist into Android TV Live TV channels, a Home screen preview row, multi-camera grid views, and a fast in-app player — configured from your phone with a QR code.
 
 - **Android TV:** `minSdk 26`, `targetSdk 35`, `compileSdk 36` (Media3 ExoPlayer 1.11, Apache-2.0)
-- **LG webOS:** webOS 5+ (`webos/`)
 - **Home Assistant companion:** [Camera Channels](https://github.com/helv-io/ha-camera-channels) generates a dynamic M3U playlist with fresh HLS tokens and signed camera logos directly from Home Assistant.
 
 ## Features
@@ -44,19 +43,6 @@ keyPassword=...
 ```
 
 Or via environment variables: `KEYSTORE_FILE`, `KEY_ALIAS`, `KEYSTORE_PASSWORD`, `KEY_PASSWORD`.
-
-## LG webOS
-
-`webos/` contains the companion webOS app (`io.helv.playlisttv`) and its local setup service.
-
-```bash
-node webos/test/gzip-playlist.js
-node webos/test/stills.js
-node webos/test/grids.js
-webos/package.sh
-```
-
-Install the resulting `.ipk` with `ares-install` or webOS Developer Mode.
 
 ## License
 
